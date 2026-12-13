@@ -43,3 +43,9 @@ jobs:
       run: |
         cd 04_integration_testing
         pytest -v
+
+    - name: Coverage check  # перевірка покриття з роботи "Покриття коду"
+      run: |
+        pip install coverage pytest-cov
+        cd 03_coverage
+        pytest --cov=app --cov-branch --cov-report=term-missing --cov-fail-under=90
