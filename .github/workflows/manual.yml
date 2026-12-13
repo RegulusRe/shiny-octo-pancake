@@ -37,7 +37,7 @@ jobs:
       - name: Second
         run: echo "Second"
       - name: Run lab.py with input
-        run: python ./9_lab/lab.py "${{ github.event.inputs.name || 'Cron' }}"
+        run: python ./08_github_actions/lab.py "${{ github.event.inputs.name || 'Cron' }}"
 
   scheduled_only:
     name: Run only on schedule
