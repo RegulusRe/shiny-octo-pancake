@@ -37,9 +37,9 @@ jobs:
 
     - name: Run Python  # запускаємо програму з попередніх занять
       run: |
-        python ./9_lab/lab.py
+        python ./08_github_actions/lab.py
 
     - name: Run integration tests  # тести з роботи "Інтеграційне тестування"
       run: |
-        cd 8_lab
+        cd 04_integration_testing
         pytest -v
