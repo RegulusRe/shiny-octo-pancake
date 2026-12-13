@@ -18,11 +18,11 @@
     ```python
     - name: Run Python
       run: |
-        python ./9_lab/lab.py
+        python ./08_github_actions/lab.py
 
     - name: Run integration tests
       run: |
-        cd 8_lab
+        cd 04_integration_testing
         pytest -v
     ```
     1. Програма вивела значення ...
